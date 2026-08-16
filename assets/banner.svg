@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4facfe" />
+      <stop offset="100%" stop-color="#00f2fe" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="800" height="200" rx="15" fill="url(#bg-grad)" />
+  
+  <!-- Dynamic floating shapes -->
+  <circle cx="100" cy="50" r="20" fill="rgba(255,255,255,0.3)">
+    <animate attributeName="cy" values="50;30;50" dur="4s" repeatCount="indefinite" />
+  </circle>
+  <rect x="700" y="150" width="30" height="30" rx="5" fill="rgba(255,255,255,0.2)" transform="rotate(45 715 165)">
+    <animateTransform attributeName="transform" type="rotate" from="0 715 165" to="360 715 165" dur="10s" repeatCount="indefinite" />
+  </rect>
+  <circle cx="750" cy="40" r="15" fill="rgba(255,255,255,0.4)">
+    <animate attributeName="r" values="15;20;15" dur="3s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="60" cy="160" r="10" fill="rgba(255,255,255,0.5)">
+    <animate attributeName="opacity" values="0.2;0.8;0.2" dur="5s" repeatCount="indefinite" />
+  </circle>
+
+  <text x="400" y="90" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="bold" fill="#ffffff" text-anchor="middle" filter="url(#glow)">
+    Awesome In-App Guidance
+  </text>
+  <text x="400" y="130" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" fill="#f0f0f0" text-anchor="middle">
+    Curated SaaS &amp; Open-Source Tools Ecosystem 🚀
+  </text>
+</svg>
