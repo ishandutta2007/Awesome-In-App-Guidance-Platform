@@ -53,14 +53,14 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## 💻 Open-Source GitHub Projects
 
+- **[Framer Motion](https://github.com/framer/motion)** [![GitHub stars](https://img.shields.io/github/stars/framer/motion?style=social&color=white)](https://github.com/framer/motion/stargazers)  
+  Often used for custom guided animations.
+
 - **[Driver.js](https://github.com/kamranahmedse/driver.js)** [![GitHub stars](https://img.shields.io/github/stars/kamranahmedse/driver.js?style=social&color=white)](https://github.com/kamranahmedse/driver.js/stargazers)  
   Lightweight, MIT-licensed library focused on highlighting elements and creating simple, elegant product tours.
 
 - **[Intro.js](https://github.com/usablica/intro.js)** [![GitHub stars](https://img.shields.io/github/stars/usablica/intro.js?style=social&color=white)](https://github.com/usablica/intro.js/stargazers)  
   Established open-source library for step-by-step product tours and interactive hints.
-
-- **[Framer Motion](https://github.com/framer/motion)** [![GitHub stars](https://img.shields.io/github/stars/framer/motion?style=social&color=white)](https://github.com/framer/motion/stargazers)  
-  Often used for custom guided animations.
 
 - **[Shepherd.js](https://github.com/shipshapecode/shepherd)** [![GitHub stars](https://img.shields.io/github/stars/shipshapecode/shepherd?style=social&color=white)](https://github.com/shipshapecode/shepherd/stargazers)  
   Mature, framework-agnostic open-source library for building highly customizable product tours.
