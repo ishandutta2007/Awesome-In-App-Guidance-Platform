@@ -49,6 +49,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[UserGuiding](https://userguiding.com/)** | Affordable no-code onboarding platform offering product tours, tooltips, checklists, and resource centers. | $174/month | 14-day free trial | $30M Valuation |
 | **[Nickelled](https://www.nickelled.com/)** | Digital adoption and guidance platform serving enterprise and mid-market needs. | $249/month | 14-day free trial | $15M Valuation |
 | **[Inline Manual](https://inlinemanual.com/)** | Digital adoption solution for creating interactive walkthroughs and knowledge bases inside applications. | $158/month | 14-day free trial | $10M Valuation |
+| **[PLG OS](https://www.plgos.com/)** | No-code in-app onboarding tours, activation checklists, help-centre widget, NPS and micro-surveys for product-led SaaS teams, targeted by user segment with activation analytics. | Free tier, paid plans as you grow | Free up to 100 monthly tracked users | Startup |
 
 
 ## 💻 Open-Source GitHub Projects
